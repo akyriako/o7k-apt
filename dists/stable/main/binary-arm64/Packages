@@ -1,13 +1,13 @@
 Package: o7k
-Version: 0.16.2
+Version: 0.17.0
 Architecture: arm64
 Maintainer: akyriako
-Installed-Size: 17280
-Filename: pool/main/o/o7k/o7k_0.16.2_linux_arm64.deb
-Size: 6267972
-MD5sum: 358a621a6549936dfb78f0f02268ab22
-SHA1: 34fb915354f73daa3ec8748c58447d0fa25b0be8
-SHA256: b7c9828caf5c2ce69dd94279ee408f5b8a39fa0872cf7b7a308ff005d31a3fbd
+Installed-Size: 18112
+Filename: pool/main/o/o7k/o7k_0.17.0_linux_arm64.deb
+Size: 6510492
+MD5sum: fad6cc12bd33b611c2e83b773e8264ed
+SHA1: 15f7ab7958978cb9b634c061e2ad584f86e51d1f
+SHA256: 8b0e6ff60110e1cebf49021e03ceedbffd37eaa83009db31e15680e04e63cdef
 Priority: optional
 Homepage: https://github.com/akyriako/o7k
 Description: Terminal UI for OpenStack
